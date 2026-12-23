@@ -1,0 +1,22 @@
+# Test outputs: ELF, compiled shim, per-run simulator logs and VCDs
+build/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Simulator / compiler outputs if produced outside build/
+*.vcd
+*.fst
+*.dasm
+*.traces
+*.so
+*.elf
+*.o
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
